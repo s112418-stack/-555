@@ -1,0 +1,23 @@
+body {
+    background-color: #0c1445; /* 深藍色天空 */
+    color: #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+canvas {
+    background-color: #0c1445; /* 畫布背景也設為天空色 */
+    border: 2px solid #444;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
